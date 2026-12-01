@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171b16" />
+  <meta name="description" content="Brew & Bliss — thoughtfully brewed coffee, slow mornings, and beautiful bites." />
+  <title>Brew & Bliss — Coffee, Comfort & Little Moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="announcement"><span class="announcement-dot"></span> Freshly brewed happiness, every single day <span class="announcement-divider">✦</span> Open daily · 8 AM – 10 PM</div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Brew and Bliss home">
+      <span class="brand-mark"><i data-lucide="coffee"></i></span>
+      <span>brew<span class="brand-amp">&</span>bliss<small>COFFEE · KITCHEN · GOOD MOOD</small></span>
+    </a>
+    <button class="mobile-menu-btn icon-btn" id="mobileMenuBtn" aria-label="Open navigation" aria-expanded="false"><i data-lucide="menu"></i></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#story" class="nav-link">Our story</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#reviews" class="nav-link">Reviews</a>
+      <a href="#visit" class="nav-link">Find us</a>
+      <a href="#visit" class="nav-book">Visit the café <i data-lucide="arrow-up-right"></i></a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle color theme"><i data-lucide="sun-moon"></i></button>
+      <button class="cart-trigger" id="cartOpen"><i data-lucide="shopping-bag"></i><span>Order</span><b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR NEIGHBOURHOOD HAPPY PLACE</div>
+        <h1>Good coffee.<br><em>Better</em> days.</h1>
+        <p class="hero-text">A little pause in your day, poured with care. Come for the coffee, stay for the conversations, and leave with a little more joy.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#menu">Explore the menu <i data-lucide="arrow-up-right"></i></a>
+          <a class="text-link" href="#story"><span class="play-icon"><i data-lucide="play"></i></span> Get to know us</a>
+        </div>
+        <div class="hero-social-proof">
+          <div class="avatar-stack">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&h=80&fit=crop&crop=faces" alt="Cafe guest">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=faces" alt="Cafe guest">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=80&h=80&fit=crop&crop=faces" alt="Cafe guest">
+          </div>
+          <div><strong>4.9/5 <span>★★★★★</span></strong><small>Loved by our local coffee people</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-main">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&auto=format&fit=crop&q=85" alt="A freshly brewed cup of coffee on a cafe table">
+        </div>
+        <div class="hero-image-small"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&auto=format&fit=crop&q=85" alt="Latte art in a ceramic cup"></div>
+        <div class="hero-sticker"><span>MADE WITH</span><strong>♥</strong><span>AND A LOT OF COFFEE</span></div>
+        <div class="hero-caption"><span class="caption-number">01 / 04</span><span>Slow mornings start here</span></div>
+      </div>
+      <div class="hero-bottom-note"><i data-lucide="map-pin"></i> A cosy corner in the heart of the city</div>
+    </section>
+
+    <section class="ticker" aria-label="Cafe highlights"><div class="ticker-track">
+      <span>Specialty coffee</span><b>✳</b><span>Freshly baked</span><b>✳</b><span>Made with love</span><b>✳</b><span>Good things take time</span><b>✳</b><span>Specialty coffee</span><b>✳</b><span>Freshly baked</span><b>✳</b><span>Made with love</span><b>✳</b><span>Good things take time</span><b>✳</b>
+    </div></section>
+
+    <section class="story section-wrap section-pad" id="story">
+      <div class="section-kicker">01 — A LITTLE ABOUT US</div>
+      <div class="story-grid">
+        <div class="story-image-wrap reveal">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1000&auto=format&fit=crop&q=85" alt="Barista preparing coffee">
+          <div class="image-tag"><i data-lucide="leaf"></i> Thoughtfully sourced</div>
+        </div>
+        <div class="story-copy reveal">
+          <p class="overline">NOT JUST A COFFEE STOP</p>
+          <h2>Made for the<br><em>in-between</em> moments.</h2>
+          <p>Between the busy mornings and the long afternoons, there should always be a place that feels like yours. We built Brew & Bliss around that simple thought.</p>
+          <p>From carefully selected beans to fresh-from-the-oven treats, every little detail is here to make your everyday feel a bit more special.</p>
+          <a class="underlined-link" href="#experience">Discover our little world <i data-lucide="arrow-up-right"></i></a>
+          <div class="story-stats">
+            <div><strong>08<span>+</span></strong><small>Years of brewing</small></div>
+            <div><strong>25<span>k</span></strong><small>Happy moments</small></div>
+            <div><strong>100<span>%</span></strong><small>Good vibes</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-wrap">
+        <div class="menu-heading reveal">
+          <div><div class="section-kicker">02 — THE GOOD STUFF</div><p class="overline">A MENU WITH A LITTLE MAGIC</p><h2>Find your <em>favourite.</em></h2></div>
+          <p>From your first sip of the day to that something-sweet moment. There's always something worth slowing down for.</p>
+        </div>
+        <div class="menu-toolbar">
+          <div class="filter-tabs" role="group" aria-label="Filter menu">
+            <button class="filter-btn active" data-filter="all">Everything</button>
+            <button class="filter-btn" data-filter="coffee">Coffee</button>
+            <button class="filter-btn" data-filter="coolers">Coolers</button>
+            <button class="filter-btn" data-filter="bites">Bites & bakes</button>
+          </div>
+          <label class="menu-search"><i data-lucide="search"></i><input id="menuSearch" type="search" placeholder="Find something delicious..." aria-label="Search menu"></label>
+        </div>
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-card reveal" data-category="coffee" data-name="velvet vanilla latte">
+            <div class="menu-card-image"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700&auto=format&fit=crop&q=85" alt="Vanilla latte"><span class="menu-badge">BESTSELLER</span><button class="quick-add" data-name="Velvet Vanilla Latte" data-price="220" aria-label="Add Velvet Vanilla Latte"><i data-lucide="plus"></i></button></div>
+            <div class="menu-card-info"><div><h3>Velvet Vanilla Latte</h3><p>Espresso, silky milk, house vanilla</p></div><strong>₹220</strong></div><div class="menu-meta"><span>COFFEE</span><span>♥ A CROWD FAVOURITE</span></div>
+          </article>
+          <article class="menu-card reveal" data-category="coffee" data-name="brown sugar cold brew">
+            <div class="menu-card-image"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=700&auto=format&fit=crop&q=85" alt="Iced cold brew"><span class="menu-badge">BARISTA PICK</span><button class="quick-add" data-name="Brown Sugar Cold Brew" data-price="250" aria-label="Add Brown Sugar Cold Brew"><i data-lucide="plus"></i></button></div>
+            <div class="menu-card-info"><div><h3>Brown Sugar Cold Brew</h3><p>Slow-steeped coffee, brown sugar foam</p></div><strong>₹250</strong></div><div class="menu-meta"><span>COFFEE</span><span>CHILLED & SMOOTH</span></div>
+          </article>
+          <article class="menu-card reveal" data-category="coolers" data-name="strawberry matcha cloud">
+            <div class="menu-card-image"><img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=700&auto=format&fit=crop&q=85" alt="Matcha drink"><span class="menu-badge">NEW IN</span><button class="quick-add" data-name="Strawberry Matcha Cloud" data-price="280" aria-label="Add Strawberry Matcha Cloud"><i data-lucide="plus"></i></button></div>
+            <div class="menu-card-info"><div><h3>Strawberry Matcha Cloud</h3><p>Bright matcha, strawberry, oat milk</p></div><strong>₹280</strong></div><div class="menu-meta"><span>COOLERS</span><span>FRESH & FUN</span></div>
+          </article>
+          <article class="menu-card reveal" data-category="bites" data-name="butter croissant">
+            <div class="menu-card-image"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=85" alt="Fresh butter croissant"><button class="quick-add" data-name="Butter Croissant" data-price="160" aria-label="Add Butter Croissant"><i data-lucide="plus"></i></button></div>
+            <div class="menu-card-info"><div><h3>Butter Croissant</h3><p>Flaky layers, golden edges, real butter</p></div><strong>₹160</strong></div><div class="menu-meta"><span>BITES & BAKES</span><span>BAKED FRESH DAILY</span></div>
+          </article>
+          <article class="menu-card reveal" data-category="bites" data-name="chocolate fudge brownie">
+            <div class="menu-card-image"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700&auto=format&fit=crop&q=85" alt="Chocolate brownie"><button class="quick-add" data-name="Chocolate Fudge Brownie" data-price="190" aria-label="Add Chocolate Fudge Brownie"><i data-lucide="plus"></i></button></div>
+            <div class="menu-card-info"><div><h3>Chocolate Fudge Brownie</h3><p>Deep cocoa, soft centre, little sea salt</p></div><strong>₹190</strong></div><div class="menu-meta"><span>BITES & BAKES</span><span>RICH & GOOEY</span></div>
+          </article>
+          <article class="menu-card reveal" data-category="coolers" data-name="peach iced tea">
+            <div class="menu-card-image"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=700&auto=format&fit=crop&q=85" alt="Iced peach tea"><button class="quick-add" data-name="Peach Iced Tea" data-price="180" aria-label="Add Peach Iced Tea"><i data-lucide="plus"></i></button></div>
+            <div class="menu-card-info"><div><h3>Peach Iced Tea</h3><p>Black tea, ripe peach, a squeeze of lime</p></div><strong>₹180</strong></div><div class="menu-meta"><span>COOLERS</span><span>LIGHT & REFRESHING</span></div>
+          </article>
+        </div>
+        <div class="menu-empty" id="menuEmpty" hidden>No matches yet. Try another search.</div>
+        <div class="menu-footer"><span>GOOD THINGS ARE ALWAYS ON THE MENU.</span><a class="button button-outline" href="#visit">Come taste for yourself <i data-lucide="arrow-up-right"></i></a></div>
+      </div>
+    </section>
+
+    <section class="experience section-wrap section-pad" id="experience">
+      <div class="section-kicker">03 — MORE THAN A CUP</div>
+      <div class="experience-grid">
+        <div class="experience-copy reveal"><p class="overline">YOUR TABLE IS WAITING</p><h2>Stay a little.<br><em>Make a day of it.</em></h2><p>Bring your favourite people, your latest book, or absolutely no plans at all. Our space is made for long chats, creative sparks and the occasional second dessert.</p>
+          <div class="experience-points"><div><i data-lucide="wifi"></i><span><b>Work-friendly corners</b><small>Good coffee, Wi-Fi and plug points.</small></span></div><div><i data-lucide="users"></i><span><b>Made for meet-ups</b><small>Catch-ups are always better over coffee.</small></span></div><div><i data-lucide="cake"></i><span><b>Little celebrations</b><small>Make your moments a little sweeter.</small></span></div></div>
+          <a class="button button-dark" href="#visit">Plan your visit <i data-lucide="arrow-up-right"></i></a>
+        </div>
+        <div class="experience-photos reveal"><img class="exp-large" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900&auto=format&fit=crop&q=85" alt="Warm and welcoming cafe interior"><img class="exp-small" src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=600&auto=format&fit=crop&q=85" alt="Coffee and pastry on a cafe table"><div class="round-note">COME AS<br>YOU ARE <span>✳</span></div></div>
+      </div>
+    </section>
+
+    <section class="quote-band"><div class="quote-inner"><span class="quote-mark">“</span><p>Some of the best conversations begin with<br><em>‘shall we get coffee?’</em></p><span class="quote-credit">— THE BREW & BLISS WAY</span></div></section>
+
+    <section class="reviews section-wrap section-pad" id="reviews">
+      <div class="reviews-heading"><div><div class="section-kicker">04 — KIND WORDS</div><p class="overline">DON'T JUST TAKE OUR WORD FOR IT</p><h2>Our people <em>say it best.</em></h2></div><div class="review-controls"><button class="icon-btn" id="reviewPrev" aria-label="Previous review"><i data-lucide="arrow-left"></i></button><button class="icon-btn" id="reviewNext" aria-label="Next review"><i data-lucide="arrow-right"></i></button></div></div>
+      <div class="review-window"><div class="review-track" id="reviewTrack">
+        <article class="review-card"><div class="stars">★★★★★</div><p>“The kind of café you walk into for a coffee and end up staying for three hours. The atmosphere is beautiful and the cold brew is a must!”</p><div class="review-person"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&crop=faces" alt=""><span><b>Ananya R.</b><small>Regular since 2022</small></span></div></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>“A lovely little escape from the city rush. The team is so warm, the pastries are fresh and every corner is picture-perfect.”</p><div class="review-person"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&h=100&fit=crop&crop=faces" alt=""><span><b>Rahul M.</b><small>Weekend coffee person</small></span></div></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>“Finally found my work-from-café spot. Great coffee, calm music and plenty of space. The vanilla latte has my heart.”</p><div class="review-person"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=faces" alt=""><span><b>Meera S.</b><small>Creative at heart</small></span></div></article>
+      </div></div>
+      <div class="review-bottom"><span>★★★★★ <b>4.9 OUT OF 5</b> · FROM OUR LOVELY GUESTS</span><div class="review-dots" id="reviewDots"><button class="active" aria-label="Review 1"></button><button aria-label="Review 2"></button><button aria-label="Review 3"></button></div></div>
+    </section>
+
+    <section class="visit-section" id="visit"><div class="section-wrap visit-grid">
+      <div class="visit-copy reveal"><div class="section-kicker">05 — COME ON IN</div><p class="overline">YOUR NEXT COFFEE DATE?</p><h2>We'll save<br><em>you a seat.</em></h2><p>Drop by for a quick pick-me-up or settle in for the afternoon. The kettle's on and there's always room for one more.</p>
+        <div class="visit-details"><div><i data-lucide="map-pin"></i><span><b>Find our little corner</b><small>12, Willow Street, Coimbatore, Tamil Nadu</small></span></div><div><i data-lucide="clock"></i><span><b>When we're brewing</b><small>Monday – Sunday · 8:00 AM – 10:00 PM</small></span></div><div><i data-lucide="phone"></i><span><b>Say hello</b><small>+91 98765 43210</small></span></div></div>
+        <a class="button button-light" href="https://maps.google.com/?q=Coimbatore" target="_blank" rel="noreferrer">Get directions <i data-lucide="arrow-up-right"></i></a>
+      </div>
+      <div class="visit-form-card reveal"><div class="form-top"><span>LET'S MAKE IT A DATE</span><i data-lucide="coffee"></i></div><h3>Book a little<br>coffee moment.</h3><form id="bookingForm">
+        <div class="form-row"><label>Your name<input name="name" type="text" placeholder="e.g. Alex Morgan" required minlength="2"></label><label>Phone number<input name="phone" type="tel" placeholder="+91 98765 43210" required pattern="[0-9+() -]{8,}"></label></div>
+        <div class="form-row"><label>Date<input name="date" type="date" required id="bookingDate"></label><label>Time<select name="time" required><option value="">Choose a time</option><option>09:00 AM</option><option>11:00 AM</option><option>01:00 PM</option><option>03:00 PM</option><option>05:00 PM</option><option>07:00 PM</option><option>09:00 PM</option></select></label></div>
+        <label>Number of guests<select name="guests" required><option value="">Select guests</option><option>1 guest</option><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6+ guests</option></select></label>
+        <label>Anything we should know? <span class="optional">(optional)</span><textarea name="notes" rows="2" placeholder="Birthday, special request..."></textarea></label>
+        <button class="button button-dark form-submit" type="submit">Request a table <i data-lucide="arrow-up-right"></i></button><small class="form-note">Demo booking form — connect a booking service or backend to receive real reservations.</small>
+      </form></div>
+    </div></section>
+
+    <section class="newsletter section-wrap"><div><p class="overline">A LITTLE GOODNESS IN YOUR INBOX</p><h2>Stay in the <em>loop.</em></h2><p>New sips, seasonal treats and little café stories. No spam, just the good stuff.</p></div><form id="newsletterForm" class="newsletter-form"><label class="sr-only" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" placeholder="Your email address" required><button type="submit">Count me in <i data-lucide="arrow-up-right"></i></button></form></section>
+  </main>
+
+  <footer class="site-footer"><div class="section-wrap footer-main"><div class="footer-brand"><a class="brand brand-footer" href="#home"><span class="brand-mark"><i data-lucide="coffee"></i></span><span>brew<span class="brand-amp">&</span>bliss<small>COFFEE · KITCHEN · GOOD MOOD</small></span></a><p>Little moments. Lovely brews.<br>A whole lot of heart.</p><div class="social-links"><a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a><a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a><a href="#" aria-label="Mail"><i data-lucide="mail"></i></a></div></div><div class="footer-col"><b>EXPLORE</b><a href="#story">Our story</a><a href="#menu">The menu</a><a href="#experience">The experience</a><a href="#reviews">Guest notes</a></div><div class="footer-col"><b>COME BY</b><span>12, Willow Street</span><span>Coimbatore, Tamil Nadu</span><span>Every day · 8 AM – 10 PM</span><a href="tel:+919876543210">+91 98765 43210</a></div><div class="footer-col footer-note"><span class="footer-sun">☼</span><p>Take a breath.<br>Take a sip.<br><em>Take your time.</em></p></div></div><div class="section-wrap footer-bottom"><span>© <span id="year"></span> BREW & BLISS. MADE WITH ♥.</span><a href="#top">BACK TO TOP ↑</a><span>GOOD COFFEE, GOOD COMPANY.</span></div></footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your order" aria-hidden="true"><div class="cart-head"><div><span class="overline">A LITTLE SOMETHING FOR YOU</span><h3>Your order <span id="drawerCount">(0)</span></h3></div><button class="icon-btn" id="cartClose" aria-label="Close cart"><i data-lucide="x"></i></button></div><div class="cart-items" id="cartItems"><div class="cart-empty"><i data-lucide="shopping-bag"></i><h4>Your bag is taking a nap.</h4><p>Add a little something from our menu.</p><button class="text-link" id="continueShopping">Explore the menu →</button></div></div><div class="cart-foot"><div class="cart-total"><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><button class="button button-dark checkout-btn" id="checkoutBtn">Continue to order <i data-lucide="arrow-right"></i></button><small>Ordering is a demo in this website preview.</small></div></aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
